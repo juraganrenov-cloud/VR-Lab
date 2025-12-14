@@ -1,0 +1,35 @@
+.about {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.about h1 {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.about ul {
+  text-align: left;
+  line-height: 2;
+  margin: 2rem 0;
+}
+
+.actions {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.button {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background-color: #646cff;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background-color 0.3s;
+}
+
+.button:hover {
+  background-color: #535bf2;
+}
