@@ -1,0 +1,35 @@
+.home {
+  text-align: center;
+  padding: 2rem;
+}
+
+.status {
+  margin: 1rem 0;
+  font-size: 1.2rem;
+}
+
+.online {
+  color: #4caf50;
+}
+
+.offline {
+  color: #f44336;
+}
+
+.actions {
+  margin-top: 2rem;
+}
+
+.button {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background-color: #646cff;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background-color 0.3s;
+}
+
+.button:hover {
+  background-color: #535bf2;
+}
