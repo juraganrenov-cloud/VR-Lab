@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A Progressive Web App for viewing 3D models with offline capabilities">
+    <meta name="theme-color" content="#000000">
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="/manifest.json">
+    
+    <!-- iOS Safari -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <meta name="apple-mobile-web-app-title" content="3D Viewer">
+    <link rel="apple-touch-icon" href="public/images/icon-192x192.png">
+    
+    <!-- Microsoft Tiles -->
+    <meta name="msapplication-TileColor" content="#000000">
+    <meta name="msapplication-TileImage" content="public/images/icon-144x144.png">
+    
+    <title>3D Model Viewer PWA</title>
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="app">
+        <header class="app-header">
+            <h1>3D Model Viewer</h1>
+            <div class="status-indicators">
+                <span id="online-status" class="status online">🟢 Online</span>
+                <button id="install-btn" class="install-btn" style="display: none;">Install App</button>
+                <button id="cache-status-btn" class="cache-btn">Check Cache</button>
+            </div>
+        </header>
+        
+        <main class="app-main">
+            <section class="model-viewer-section">
+                <h2>Featured 3D Models</h2>
+                <div class="model-grid" id="model-grid">
+                    <!-- Models will be loaded dynamically -->
+                </div>
+            </section>
+            
+            <section class="upload-section">
+                <h2>Upload Your Model</h2>
+                <div class="upload-area" id="upload-area">
+                    <input type="file" id="file-input" accept=".glb,.gltf,.obj,.fbx,.dae,.stl" style="display: none;">
+                    <button id="upload-btn" class="upload-btn">Choose 3D Model File</button>
+                    <p>Supported formats: GLB, GLTF, OBJ, FBX, DAE, STL</p>
+                </div>
+            </section>
+        </main>
+        
+        <footer class="app-footer">
+            <div class="cache-info" id="cache-info">
+                <h3>Cache Status</h3>
+                <div id="cache-details"></div>
+            </div>
+        </footer>
+    </div>
+    
+    <!-- Loading Overlay -->
+    <div id="loading-overlay" class="loading-overlay" style="display: none;">
+        <div class="loading-spinner"></div>
+        <p>Loading 3D model...</p>
+    </div>
+    
+    <!-- Service Worker Registration -->
+    <script src="js/app.js"></script>
+</body>
+</html>
