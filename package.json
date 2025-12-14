@@ -1,0 +1,73 @@
+{
+  "name": "3d-model-viewer-pwa",
+  "version": "1.0.0",
+  "description": "A Progressive Web App for viewing 3D models with offline capabilities",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000 --bind 0.0.0.0 --directory .",
+    "serve": "npx https-server -p 8000 -C cert.pem -K key.pem",
+    "dev": "npm run start",
+    "build": "echo 'No build step required for static PWA'",
+    "test": "echo 'No tests specified'",
+    "lint": "echo 'No linting configured'",
+    "audit": "echo 'Run Lighthouse audit in browser DevTools'"
+  },
+  "keywords": [
+    "pwa",
+    "3d",
+    "models",
+    "offline",
+    "service-worker",
+    "progressive-web-app",
+    "cache",
+    "glb",
+    "gltf",
+    "obj",
+    "webgl"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/3d-model-viewer-pwa.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/3d-model-viewer-pwa/issues"
+  },
+  "homepage": "https://github.com/yourusername/3d-model-viewer-pwa#readme",
+  "devDependencies": {},
+  "dependencies": {},
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead",
+    "not ie 11"
+  ],
+  "pwa": {
+    "name": "3D Model Viewer PWA",
+    "short_name": "3D Viewer",
+    "description": "A Progressive Web App for viewing 3D models with offline capabilities",
+    "theme_color": "#000000",
+    "background_color": "#ffffff",
+    "display": "standalone",
+    "orientation": "portrait-primary",
+    "start_url": "/",
+    "scope": "/",
+    "icons": [
+      {
+        "src": "public/images/icon-192x192.png",
+        "sizes": "192x192",
+        "type": "image/png"
+      },
+      {
+        "src": "public/images/icon-512x512.png",
+        "sizes": "512x512",
+        "type": "image/png"
+      }
+    ]
+  }
+}

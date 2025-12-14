@@ -1,0 +1,77 @@
+{
+  "models": [
+    {
+      "id": "sample-cube",
+      "name": "Sample Cube",
+      "description": "A basic 3D cube model for testing offline functionality",
+      "format": "GLB",
+      "category": "basic",
+      "size": "2.3 KB",
+      "icon": "🧊",
+      "file": "/public/models/sample-cube.glb",
+      "thumbnail": "/public/images/placeholder-model.png",
+      "tags": ["cube", "basic", "test"],
+      "uploadDate": "2024-01-01",
+      "compatibility": {
+        "webgl": true,
+        "mobile": true,
+        "offline": true
+      }
+    },
+    {
+      "id": "sample-sphere",
+      "name": "Sample Sphere", 
+      "description": "A basic 3D sphere with smooth shading",
+      "format": "GLTF",
+      "category": "basic",
+      "size": "4.7 KB",
+      "icon": "⚪",
+      "file": "/public/models/sample-sphere.gltf",
+      "thumbnail": "/public/images/placeholder-model.png",
+      "tags": ["sphere", "basic", "geometry"],
+      "uploadDate": "2024-01-01",
+      "compatibility": {
+        "webgl": true,
+        "mobile": true,
+        "offline": true
+      }
+    },
+    {
+      "id": "sample-pyramid",
+      "name": "Sample Pyramid",
+      "description": "A 3D pyramid with 4 triangular faces",
+      "format": "OBJ",
+      "category": "basic", 
+      "size": "1.8 KB",
+      "icon": "🔺",
+      "file": "/public/models/sample-pyramid.obj",
+      "thumbnail": "/public/images/placeholder-model.png",
+      "tags": ["pyramid", "basic", "geometry"],
+      "uploadDate": "2024-01-01",
+      "compatibility": {
+        "webgl": true,
+        "mobile": true,
+        "offline": true
+      }
+    }
+  ],
+  "categories": [
+    {
+      "id": "basic",
+      "name": "Basic Shapes",
+      "description": "Simple geometric shapes for testing"
+    },
+    {
+      "id": "complex",
+      "name": "Complex Models", 
+      "description": "Detailed 3D models and sculptures"
+    },
+    {
+      "id": "architecture",
+      "name": "Architecture",
+      "description": "Buildings and structural designs"
+    }
+  ],
+  "supportedFormats": ["GLB", "GLTF", "OBJ", "FBX", "DAE", "STL"],
+  "lastUpdated": "2024-01-01T00:00:00Z"
+}
